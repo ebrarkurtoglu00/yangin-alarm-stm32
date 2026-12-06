@@ -1,0 +1,28 @@
+PC testi: fire_logic + sensor_sim (24 adim)
+
+[ 0 s] Duman:  10 % | Sicaklik: 24.0 C |       | Durum: NORMAL | Beklenen: NORMAL [OK]
+[ 1 s] Duman:  11 % | Sicaklik: 24.0 C |       | Durum: NORMAL | Beklenen: NORMAL [OK]
+[ 2 s] Duman:  10 % | Sicaklik: 25.0 C |       | Durum: NORMAL | Beklenen: NORMAL [OK]
+[ 3 s] Duman:  80 % | Sicaklik: 25.0 C |       | Durum: NORMAL | Beklenen: NORMAL [OK]
+[ 4 s] Duman:  12 % | Sicaklik: 25.0 C |       | Durum: NORMAL | Beklenen: NORMAL [OK]
+[ 5 s] Duman:  65 % | Sicaklik: 26.0 C |       | Durum: NORMAL | Beklenen: NORMAL [OK]
+[ 6 s] Duman:  70 % | Sicaklik: 27.0 C |       | Durum: NORMAL | Beklenen: NORMAL [OK]
+[ 7 s] Duman:  75 % | Sicaklik: 28.0 C |       | Durum: ALARM  | Beklenen: ALARM  [OK]
+[ 8 s] Duman:  78 % | Sicaklik: 29.0 C |       | Durum: ALARM  | Beklenen: ALARM  [OK]
+[ 9 s] Duman:  76 % | Sicaklik: 29.0 C | RESET | Durum: ALARM  | Beklenen: ALARM  [OK]
+[10 s] Duman:  20 % | Sicaklik: 27.0 C |       | Durum: ALARM  | Beklenen: ALARM  [OK]
+[11 s] Duman:  12 % | Sicaklik: 26.0 C |       | Durum: ALARM  | Beklenen: ALARM  [OK]
+[12 s] Duman:  11 % | Sicaklik: 25.0 C | RESET | Durum: NORMAL | Beklenen: NORMAL [OK]
+[13 s] Duman:  10 % | Sicaklik: 25.0 C |       | Durum: NORMAL | Beklenen: NORMAL [OK]
+[14 s] Duman:  10 % | Sicaklik: ARIZA  |       | Durum: FAULT  | Beklenen: FAULT  [OK]
+[15 s] Duman:  10 % | Sicaklik: ARIZA  |       | Durum: FAULT  | Beklenen: FAULT  [OK]
+[16 s] Duman: ARIZA | Sicaklik: 25.0 C |       | Durum: FAULT  | Beklenen: FAULT  [OK]
+[17 s] Duman:  10 % | Sicaklik: 25.0 C |       | Durum: NORMAL | Beklenen: NORMAL [OK]
+[18 s] Duman: ARIZA | Sicaklik: 50.0 C |       | Durum: FAULT  | Beklenen: FAULT  [OK]
+[19 s] Duman: ARIZA | Sicaklik: 60.0 C |       | Durum: FAULT  | Beklenen: FAULT  [OK]
+[20 s] Duman: ARIZA | Sicaklik: 63.0 C |       | Durum: FAULT  | Beklenen: FAULT  [OK]
+[21 s] Duman: ARIZA | Sicaklik: 66.0 C |       | Durum: ALARM  | Beklenen: ALARM  [OK]
+[22 s] Duman: ARIZA | Sicaklik: 40.0 C | RESET | Durum: FAULT  | Beklenen: FAULT  [OK]
+[23 s] Duman:  10 % | Sicaklik: 25.0 C |       | Durum: NORMAL | Beklenen: NORMAL [OK]
+
+Sonuc: 24/24 adim basarili
